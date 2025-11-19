@@ -2,7 +2,6 @@
 
 A full-stack web application for discovering and rating stores with role-based access control and real-time analytics.
 
-![Tech Stack](https://img.shields.io/badge/Stack-MERN-blue)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5.0-blue)
 ![React](https://img.shields.io/badge/React-18-61dafb)
 ![Node.js](https://img.shields.io/badge/Node.js-20-green)
